@@ -1,12 +1,19 @@
 # 기획
 
 담당: 서혜연, 김정호, JIWON KIM, ParkBareum
+
 마감일: 2021년 11월 8일
+
 시작일: 2021년 11월 6일
+
 요약: 1차 회의
+
 유형: 기획, 발표
+
 중요도: 높음
+
 진행상황: 🙌 완료
+
 
 2021년 11월 7일 오전 12:00 1차 기획 회의
 
@@ -18,14 +25,17 @@
 > 팀명
 > 
 
-![Untitled](%E1%84%80%E1%85%B5%E1%84%92%E1%85%AC%E1%86%A8%2049a6caca066f440c8f3ba8e0c41d59b0/Untitled.png)
+![팀명](https://user-images.githubusercontent.com/42148741/140858397-2aa05339-08b1-463e-a63a-90b661680fe8.png)
+
 
 Switeam(aka. 최수종)
 
 > 역할 나누기
 > 
 
-[업무 분장](https://www.notion.so/146b8724695b4e34b0fac273ff42afd5)
+업무 분장
+
+![업무분장](https://user-images.githubusercontent.com/42148741/140858787-9456fd6e-43d2-4401-be16-63b26d9c266e.png)
 
 <aside>
 ✍️ 주제 정하기
@@ -46,13 +56,6 @@ Switeam(aka. 최수종)
     - Github 그룹 랭킹 앱
 
 [주제 투표](https://www.notion.so/04014946247a45a99435361909301a73)
-
-> 참고 자료
-> 
-
-![추억의 싸이월드...](%E1%84%80%E1%85%B5%E1%84%92%E1%85%AC%E1%86%A8%2049a6caca066f440c8f3ba8e0c41d59b0/Untitled%201.png)
-
-추억의 싸이월드...
 
 [https://devfolio.kr/project/78](https://devfolio.kr/project/78)
 
